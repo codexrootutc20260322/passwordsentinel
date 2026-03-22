@@ -1,0 +1,5 @@
+[project]
+name = "passwordsentinel"
+version = "0.1.0"
+description = "Password strength analyzer with opinionated scoring and explanations."
+requires-python = ">=3.11"
